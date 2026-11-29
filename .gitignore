@@ -18,6 +18,9 @@
 /.next-build/
 /out/
 
+# opennextjs-cloudflare build output
+/.open-next/
+
 # production
 /build
 
